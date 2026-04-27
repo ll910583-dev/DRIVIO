@@ -1,0 +1,13 @@
+// Source - https://stackoverflow.com/a/67274926
+// Posted by Ashnet
+// Retrieved 2026-03-28, License - CC BY-SA 4.0
+
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@android:color/white" />    
+    <!-- <item>
+        <bitmap
+            android:gravity="center"
+            android:src="@mipmap/ic_launcher" />
+    </item> -->
+</layer-list>

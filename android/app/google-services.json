@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "534565658563",
+    "project_id": "drivio-app-15243",
+    "storage_bucket": "drivio-app-15243.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:534565658563:android:d3d69629da49104c886776",
+        "android_client_info": {
+          "package_name": "com.example.drivio"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "534565658563-k8v5b5n8qi8koolk0rb2vg9q623juup1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.drivio",
+            "certificate_hash": "9b15f6ae3f2a6cb25af3e6ed87e64289d1ccc93f"
+          }
+        },
+        {
+          "client_id": "534565658563-3e5p3efa1ln1trjuegkmf4lit44ma161.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpyFz183Pz4zU70AXHNRpQOcuw-S1JZ_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "534565658563-3e5p3efa1ln1trjuegkmf4lit44ma161.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "534565658563-39guakjnvedlqbrshu5rf3t7icqap0md.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.drivio"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
